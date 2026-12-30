@@ -193,4 +193,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Off The Grid · Updated 2026-12-29 · Shared under the MIT License*
+*Off The Grid · Updated 2026-12-30 · Shared under the MIT License*
